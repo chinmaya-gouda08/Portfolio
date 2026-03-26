@@ -7,6 +7,7 @@ import AboutSection from "@/components/AboutSection";
 import SkillsSection from "@/components/SkillsSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import AchievementsSection from "@/components/AchievementsSection";
+import EducationSection from "@/components/EducationSection";
 import ResumeSection from "@/components/ResumeSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
@@ -39,7 +40,7 @@ const Index = () => {
       });
 
       gsap.utils
-        .toArray<HTMLElement>("#about .glass-card, #skills .rounded-xl, #projects .group, #achievements .rounded-xl, #contact .space-y-4 a, #contact form")
+        .toArray<HTMLElement>("#about .glass-card, #skills .rounded-xl, #education .group, #projects .group, #achievements .rounded-xl, #contact .space-y-4 a, #contact form")
         .forEach((item) => {
           gsap.fromTo(
             item,
@@ -71,6 +72,7 @@ const Index = () => {
       <SkillsSection />
       <ProjectsSection />
       <AchievementsSection />
+      <EducationSection />
       <ResumeSection />
       <ContactSection />
       <Footer />

@@ -5,7 +5,7 @@ import emailjs from "@emailjs/browser";
 
 const info = [
   { icon: Mail, label: "chinmayakumaar8888@gmail.com", href: "mailto:chinmayakumaar8888@gmail.com", value: "Email" },
-  { icon: Phone, label: "9861488655", href: "tel:+919861488655", value: "Phone" },
+  { icon: Phone, label: "+91 9861488655", href: "tel:+919861488655", value: "Phone" },
   { icon: Linkedin, label: "linkedin.com/in/chinmaya08", href: "https://linkedin.com/in/chinmaya08", value: "LinkedIn" },
   { icon: Github, label: "github.com/chinmaya-gouda08", href: "https://github.com/chinmaya-gouda08", value: "GitHub" },
   { icon: MapPin, label: "Odisha, India", href: "#", value: "Location" },
